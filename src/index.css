@@ -1,0 +1,93 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-outfit: 'Outfit', sans-serif;
+    --font-space: 'Space Grotesk', sans-serif;
+
+    --background: 270 50% 8%;
+    --foreground: 270 20% 95%;
+    --card: 270 40% 12%;
+    --card-foreground: 270 20% 95%;
+    --popover: 270 40% 12%;
+    --popover-foreground: 270 20% 95%;
+    --primary: 330 85% 60%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 270 60% 25%;
+    --secondary-foreground: 270 20% 95%;
+    --muted: 270 30% 18%;
+    --muted-foreground: 270 15% 60%;
+    --accent: 45 100% 60%;
+    --accent-foreground: 270 50% 8%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 270 30% 20%;
+    --input: 270 30% 20%;
+    --ring: 330 85% 60%;
+    --chart-1: 330 85% 60%;
+    --chart-2: 270 60% 50%;
+    --chart-3: 45 100% 60%;
+    --chart-4: 200 80% 55%;
+    --chart-5: 150 60% 50%;
+    --radius: 0.75rem;
+    --sidebar-background: 270 40% 10%;
+    --sidebar-foreground: 270 20% 95%;
+    --sidebar-primary: 330 85% 60%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 270 60% 25%;
+    --sidebar-accent-foreground: 270 20% 95%;
+    --sidebar-border: 270 30% 20%;
+    --sidebar-ring: 330 85% 60%;
+  }
+
+  .dark {
+    --background: 270 50% 8%;
+    --foreground: 270 20% 95%;
+    --card: 270 40% 12%;
+    --card-foreground: 270 20% 95%;
+    --popover: 270 40% 12%;
+    --popover-foreground: 270 20% 95%;
+    --primary: 330 85% 60%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 270 60% 25%;
+    --secondary-foreground: 270 20% 95%;
+    --muted: 270 30% 18%;
+    --muted-foreground: 270 15% 60%;
+    --accent: 45 100% 60%;
+    --accent-foreground: 270 50% 8%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 270 30% 20%;
+    --input: 270 30% 20%;
+    --ring: 330 85% 60%;
+    --chart-1: 330 85% 60%;
+    --chart-2: 270 60% 50%;
+    --chart-3: 45 100% 60%;
+    --chart-4: 200 80% 55%;
+    --chart-5: 150 60% 50%;
+    --sidebar-background: 270 40% 10%;
+    --sidebar-foreground: 270 20% 95%;
+    --sidebar-primary: 330 85% 60%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 270 60% 25%;
+    --sidebar-accent-foreground: 270 20% 95%;
+    --sidebar-border: 270 30% 20%;
+    --sidebar-ring: 330 85% 60%;
+  }
+}
+
+@layer base {
+  * {
+    border-color: hsl(var(--border));
+  }
+
+  body {
+    font-family: var(--font-space);
+    background: hsl(var(--background));
+    color: hsl(var(--foreground));
+  }
+}
